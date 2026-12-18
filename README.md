@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi all, I'm BoldMagnet32
 
-<!--
-**BoldMagnet32/BoldMagnet32** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Keep calm and refactor. Network engineer.
 
-Here are some ideas to get you started:
+**What do you do?**
+I'm a network engineer. Here for the commits. Based in Rosario.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do outside of code?**
+Into fountain pens. Usually outside when the weather cooperates.
+
+**What do you work with?**
+Zig, Bash, Swift & iOS, C & Linux, SQL & PostgreSQL.
+
+_Feel free to reach out if something here resonates._
